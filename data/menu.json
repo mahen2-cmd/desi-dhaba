@@ -1,0 +1,812 @@
+{
+  "restaurant": "Desi Dhaba",
+  "brand_sub": "by Taste of Lahore",
+  "currency": "EUR",
+  "notes": "v3 (2026-11-21): owner's list with prices. Removed vs v2: Mutton Leg Roast, Beef Karahi, Daal Makhni, Plain Paratha, Beef Buna, Paratha & Chapati (bread). Added: Lacha Paratha, Pakistani Paratha, Coffee, Single/Full Salad, Raita. Old versions: data/menu-v1.json, data/menu-v2.json.",
+  "pages": [
+    {
+      "id": "breakfast",
+      "title": "Breakfast",
+      "timings": "8:00 - 12:00",
+      "layout_note": "Halwa Puri at the top. QR codes (Website, Google Review, Menu, Wi-Fi) on this first page.",
+      "photos": [
+        "halwa-puri",
+        "koliza-buna",
+        "gorur-buri-buna"
+      ],
+      "qr_codes": [
+        "Website",
+        "Google Review",
+        "Menu",
+        "Wi-Fi"
+      ],
+      "sections": [
+        {
+          "title": "Breakfast",
+          "items": [
+            {
+              "id": "halwa-puri",
+              "name": "Halwa Puri",
+              "price": 6,
+              "featured_top": true,
+              "served_with": "Two Puri, Chana & Halwa"
+            },
+            {
+              "id": "dal-bhaji-naan",
+              "name": "Dal Bhaji + 1 Naan",
+              "price": 3
+            },
+            {
+              "id": "chana-naan",
+              "name": "Chana + 1 Naan",
+              "price": 3
+            },
+            {
+              "id": "aloo-paratha-chai",
+              "name": "Aalo Paratha + Chai",
+              "price": 3
+            },
+            {
+              "id": "anda-paratha-chai",
+              "name": "Anda Paratha + Chai",
+              "price": 3
+            },
+            {
+              "id": "qeema-paratha-chai",
+              "name": "Qeema Paratha + Chai",
+              "price": 4.5
+            },
+            {
+              "id": "lacha-paratha",
+              "name": "Lacha Paratha",
+              "price": 1
+            },
+            {
+              "id": "pakistani-paratha",
+              "name": "Pakistani Paratha",
+              "price": 1.5,
+              "name_pt": "Paratha Paquistanês"
+            },
+            {
+              "id": "gorur-buri-buna",
+              "name": "Gorur Buri Buna",
+              "price": 6,
+              "served_with": "Two Naan / Paratha",
+              "availability": "Sat & Sun only"
+            },
+            {
+              "id": "koliza-buna",
+              "name": "Koliza Buna",
+              "price": 6,
+              "served_with": "Two Naan / Paratha"
+            }
+          ]
+        }
+      ],
+      "order": 1,
+      "title_pt": "Pequeno-Almoço"
+    },
+    {
+      "id": "lahori",
+      "title": "Lahori Dishes",
+      "photos": [
+        "kofta-chana",
+        "nihari",
+        "haleem",
+        "paya"
+      ],
+      "sections": [
+        {
+          "title": "Lahori Dish",
+          "items": [
+            {
+              "id": "lahori-chana",
+              "name": "Lahori Chana",
+              "price": 3.5,
+              "name_pt": "Chana de Lahore"
+            },
+            {
+              "id": "chicken-chana",
+              "name": "Chicken Chana",
+              "price": 4,
+              "name_pt": "Chana com Frango"
+            },
+            {
+              "id": "kofta-chana",
+              "name": "Kofta Chana",
+              "price": 5,
+              "name_pt": "Chana com Kofta"
+            },
+            {
+              "id": "haleem",
+              "name": "Haleem (Chicken / Beef)",
+              "price": 5,
+              "options": [
+                "Chicken",
+                "Beef"
+              ],
+              "name_pt": "Haleem (Frango / Vaca)"
+            },
+            {
+              "id": "nihari",
+              "name": "Nihari",
+              "price": 5
+            },
+            {
+              "id": "paya",
+              "name": "Paya",
+              "price": 3.5
+            }
+          ]
+        }
+      ],
+      "order": 2,
+      "title_pt": "Pratos de Lahore"
+    },
+    {
+      "id": "veg",
+      "title": "Veg",
+      "photos": [
+        "daal-mash",
+        "mix-vegetable",
+        "palak-paneer"
+      ],
+      "sections": [
+        {
+          "title": "Veg",
+          "note": "Every dish served with Two Naan + Salad + Raita",
+          "items": [
+            {
+              "id": "daal-mash",
+              "name": "Daal Mash",
+              "price": 5.99,
+              "served_with": "Two Naan + Salad + Raita"
+            },
+            {
+              "id": "rajma",
+              "name": "Rajma",
+              "price": 6.49,
+              "served_with": "Two Naan + Salad + Raita"
+            },
+            {
+              "id": "palak-paneer",
+              "name": "Palak Paneer",
+              "price": 6.99,
+              "served_with": "Two Naan + Salad + Raita"
+            },
+            {
+              "id": "mix-vegetable",
+              "name": "Mix Vegetable",
+              "price": 4.99,
+              "served_with": "Two Naan + Salad + Raita",
+              "name_pt": "Legumes Mistos"
+            },
+            {
+              "id": "tadka-daal",
+              "name": "Tadka Daal",
+              "price": 5.99,
+              "served_with": "Two Naan + Salad + Raita"
+            }
+          ],
+          "note_pt": "Todos os pratos servidos com dois naans, salada e raita"
+        }
+      ],
+      "order": 3,
+      "title_pt": "Vegetariano"
+    },
+    {
+      "id": "rice",
+      "title": "Rice / Biryani",
+      "layout_note": "Bottom pictures enlarged.",
+      "sections": [
+        {
+          "title": "Rice",
+          "items": [
+            {
+              "id": "chicken-karachi-biryani",
+              "name": "Chicken Karachi Biryani",
+              "price": 5.99,
+              "photo_note": "photo should show aloo and boiled eggs",
+              "name_pt": "Biryani de Frango à Karachi"
+            },
+            {
+              "id": "mutton-karachi-biryani",
+              "name": "Mutton Karachi Biryani",
+              "price": 7.99,
+              "name_pt": "Biryani de Carneiro à Karachi"
+            },
+            {
+              "id": "beef-kabuli-pulao",
+              "name": "Beef Kabuli Pulao",
+              "price": 7.49,
+              "name_pt": "Kabuli Pulao de Vaca"
+            },
+            {
+              "id": "beef-pulao",
+              "name": "Beef Pulao",
+              "price": 6.49,
+              "name_pt": "Pulao de Vaca"
+            },
+            {
+              "id": "murgh-pulao",
+              "name": "Murgh Pulao",
+              "price": 7.99,
+              "served_with": "Rice + Chicken Roast + Egg + Salad",
+              "availability": "Friday only"
+            },
+            {
+              "id": "veg-khichri",
+              "name": "Veg Khichri",
+              "price": 4.99,
+              "served_with": "Boiled Egg",
+              "availability": "Wednesday only",
+              "name_pt": "Khichri Vegetariano"
+            },
+            {
+              "id": "plain-rice",
+              "name": "Plain Rice",
+              "price": 1.5,
+              "name_pt": "Arroz Branco"
+            }
+          ]
+        }
+      ],
+      "order": 4,
+      "title_pt": "Arroz / Biryani"
+    },
+    {
+      "id": "bangla",
+      "title": "Bangla Dish",
+      "photos": [
+        "hasher-mangsho",
+        "dorada-fish",
+        "shorisha-ilish",
+        "three-bhorta"
+      ],
+      "sections": [
+        {
+          "title": "Bangla Dish",
+          "items": [
+            {
+              "id": "beef-kalo-bhuna",
+              "name": "Beef Kalo Vuna",
+              "price": 7.99,
+              "served_with": "Rice + Dal",
+              "name_pt": "Kalo Vuna de Vaca"
+            },
+            {
+              "id": "beef-shatkora",
+              "name": "Beef Shatkora",
+              "price": 6.99,
+              "served_with": "Rice + Dal",
+              "name_pt": "Shatkora de Vaca"
+            },
+            {
+              "id": "kachki-fish",
+              "name": "Kaski Fish",
+              "price": 5.99,
+              "served_with": "Rice + Dal",
+              "open_question": "Probably Kachki; confirm spelling.",
+              "name_pt": "Peixe Kaski"
+            },
+            {
+              "id": "rui-fish",
+              "name": "Rui Fish",
+              "price": 5.99,
+              "served_with": "Rice + Dal",
+              "name_pt": "Peixe Rui"
+            },
+            {
+              "id": "pabda-fish",
+              "name": "Pabda Fish",
+              "price": 6.99,
+              "served_with": "Rice + Dal",
+              "name_pt": "Peixe Pabda"
+            },
+            {
+              "id": "dorada-fish",
+              "name": "Dorada Fish",
+              "served_with": "Rice + Dal",
+              "sizes": [
+                [
+                  "Half",
+                  6.99
+                ],
+                [
+                  "Full",
+                  12.99
+                ]
+              ],
+              "name_pt": "Dourada"
+            },
+            {
+              "id": "boal-fish",
+              "name": "Buol Fish",
+              "price": 9.99,
+              "served_with": "Rice + Dal",
+              "open_question": "Probably Boal; confirm spelling.",
+              "name_pt": "Peixe Buol"
+            },
+            {
+              "id": "three-bhorta",
+              "name": "Three Types of Bhorta",
+              "price": 4.99,
+              "served_with": "Rice",
+              "note": "Owner writes \"Three types of vodka\"; photo list says Bhorta.",
+              "name_pt": "Três Tipos de Bhorta"
+            },
+            {
+              "id": "hasher-mangsho",
+              "name": "Hasher Gosto (Duck Meat)",
+              "price": 6.99,
+              "served_with": "Rice + Dal",
+              "name_pt": "Hasher Gosto (Pato)"
+            },
+            {
+              "id": "goru-bhuri-bhuna",
+              "name": "Goru Voot Bhuna",
+              "price": 5.99
+            },
+            {
+              "id": "kolija-bhuna",
+              "name": "Koliza Bhuna",
+              "price": 5.99
+            },
+            {
+              "id": "shorisha-ilish",
+              "name": "Shorisha Ilish",
+              "price": 9.99
+            }
+          ]
+        }
+      ],
+      "order": 5,
+      "title_pt": "Pratos Bengalis"
+    },
+    {
+      "id": "mutton-chicken",
+      "title": "Pakistani Dishes",
+      "portions": [
+        "Quarter",
+        "Half",
+        "Full"
+      ],
+      "layout_note": "Mutton (and Beef) left, Chicken right. Quarter/Half/Full prices where given.",
+      "photos": [
+        "aloo-beef-keema",
+        "mutton-korma",
+        "butter-chicken"
+      ],
+      "sections": [
+        {
+          "title": "Mutton",
+          "side": "left",
+          "items": [
+            {
+              "id": "mutton-korma",
+              "name": "Mutton Korma",
+              "portion_prices": {
+                "Quarter": 5.5,
+                "Half": 10.99,
+                "Full": 21.99
+              },
+              "name_pt": "Korma de Carneiro"
+            },
+            {
+              "id": "mutton-white-karahi",
+              "name": "Mutton White Karahi",
+              "portion_prices": {
+                "Quarter": 5.99,
+                "Half": 11.49,
+                "Full": 22.99
+              },
+              "name_pt": "Karahi Branco de Carneiro"
+            },
+            {
+              "id": "mutton-karahi",
+              "name": "Mutton Karahi",
+              "portion_prices": {
+                "Quarter": 5.49,
+                "Half": 10.49,
+                "Full": 20.99
+              },
+              "name_pt": "Karahi de Carneiro"
+            }
+          ],
+          "title_pt": "Carneiro"
+        },
+        {
+          "title": "Beef",
+          "side": "left",
+          "items": [
+            {
+              "id": "aloo-beef-keema",
+              "name": "Aalo Beef Keema",
+              "price": 7.99,
+              "name_pt": "Keema de Vaca com Batata"
+            }
+          ],
+          "title_pt": "Vaca"
+        },
+        {
+          "title": "Chicken",
+          "side": "right",
+          "items": [
+            {
+              "id": "chicken-korma",
+              "name": "Chicken Korma",
+              "portion_prices": {
+                "Quarter": 4.99,
+                "Half": 9.49,
+                "Full": 18.95
+              },
+              "name_pt": "Korma de Frango"
+            },
+            {
+              "id": "chicken-white-karahi",
+              "name": "Chicken White Karahi",
+              "portion_prices": {
+                "Quarter": 5.49,
+                "Half": 10.49,
+                "Full": 20.95
+              },
+              "name_pt": "Karahi Branco de Frango"
+            },
+            {
+              "id": "butter-chicken",
+              "name": "Butter Chicken",
+              "price": 7.99,
+              "name_pt": "Frango com Manteiga"
+            },
+            {
+              "id": "chicken-chatpata",
+              "name": "Chicken Chatpata",
+              "price": 7.99,
+              "name_pt": "Frango Chatpata"
+            },
+            {
+              "id": "charkul-karahi",
+              "name": "Charkul Karahi",
+              "portion_prices": {
+                "Half": 10.99,
+                "Full": 20.99
+              }
+            }
+          ],
+          "title_pt": "Frango"
+        }
+      ],
+      "order": 6,
+      "title_pt": "Pratos Paquistaneses"
+    },
+    {
+      "id": "bbq",
+      "title": "BBQ",
+      "photos": [
+        "mix-platter",
+        "salmon-fish",
+        "beef-tikka-boti",
+        "seekh-kabab-chicken",
+        "camaro-grill",
+        "dorada-grill"
+      ],
+      "sections": [
+        {
+          "title": "BBQ",
+          "items": [
+            {
+              "id": "seekh-kabab-beef",
+              "name": "Beef Seekh Kabab",
+              "price": 7.49,
+              "portion": "2 seekh",
+              "served_with": "Two Naan + Raita + Salad",
+              "name_pt": "Seekh Kabab de Vaca"
+            },
+            {
+              "id": "seekh-kabab-chicken",
+              "name": "Chicken Seekh Kabab",
+              "price": 6.99,
+              "portion": "2 seekh",
+              "served_with": "Two Naan + Raita + Salad",
+              "name_pt": "Seekh Kabab de Frango"
+            },
+            {
+              "id": "chicken-tikka",
+              "name": "Chicken Tikka",
+              "price": 6.99,
+              "portion": "2 seekh",
+              "served_with": "Two Naan + Raita + Salad",
+              "name_pt": "Tikka de Frango"
+            },
+            {
+              "id": "malai-boti",
+              "name": "Malai Boti",
+              "price": 7.49,
+              "portion": "2 seekh",
+              "served_with": "Two Naan + Raita + Salad"
+            },
+            {
+              "id": "chicken-wings",
+              "name": "Chicken Wings",
+              "price": 5.99,
+              "portion": "2 seekh",
+              "served_with": "Two Naan + Raita + Salad",
+              "name_pt": "Asas de Frango"
+            },
+            {
+              "id": "beef-tikka-boti",
+              "name": "Beef Tikka Boti",
+              "price": 4.99,
+              "portion": "1 seekh",
+              "name_pt": "Tikka Boti de Vaca"
+            },
+            {
+              "id": "mix-platter",
+              "name": "Mix Platter",
+              "price": 15.99,
+              "portion": "1 seekh of each of the six BBQ items",
+              "name_pt": "Prato Misto"
+            },
+            {
+              "id": "camaro-grill",
+              "name": "Camaro Grill",
+              "price": 9.99,
+              "name_pt": "Camarão Grelhado"
+            },
+            {
+              "id": "salmon-fish",
+              "name": "Salmon Fish",
+              "price": 10.99,
+              "name_pt": "Salmão Grelhado"
+            },
+            {
+              "id": "dorada-grill",
+              "name": "Dorada Grill",
+              "price": 11.99,
+              "name_pt": "Dourada Grelhada"
+            }
+          ]
+        }
+      ],
+      "order": 7,
+      "top_photos": 2,
+      "title_pt": "Grelhados"
+    },
+    {
+      "id": "bread",
+      "title": "Bread",
+      "photos": [
+        "roghni-naan",
+        "cheese-garlic-naan",
+        "plain-naan"
+      ],
+      "sections": [
+        {
+          "title": "Bread Item",
+          "items": [
+            {
+              "id": "plain-naan",
+              "name": "Plain Naan",
+              "price": 1,
+              "name_pt": "Naan Simples"
+            },
+            {
+              "id": "plain-roti",
+              "name": "Plain Roti",
+              "price": 1,
+              "name_pt": "Roti Simples"
+            },
+            {
+              "id": "garlic-naan",
+              "name": "Garlic Naan",
+              "price": 1.5,
+              "name_pt": "Naan de Alho"
+            },
+            {
+              "id": "cheese-naan",
+              "name": "Cheese Naan",
+              "price": 2,
+              "name_pt": "Naan de Queijo"
+            },
+            {
+              "id": "kulcha-naan",
+              "name": "Kulcha Naan",
+              "price": 1.5
+            },
+            {
+              "id": "roghni-naan",
+              "name": "Roghni Naan",
+              "price": 2.5
+            },
+            {
+              "id": "cheese-garlic-naan",
+              "name": "Cheese Garlic Naan",
+              "price": 2.99,
+              "name_pt": "Naan de Queijo e Alho"
+            }
+          ]
+        }
+      ],
+      "order": 8,
+      "title_pt": "Pão"
+    },
+    {
+      "id": "drinks-dessert",
+      "title": "Drinks & Dessert",
+      "photos": [
+        "mango-lassi",
+        "ras-malai",
+        "cappuccino",
+        "mix-sweet"
+      ],
+      "top_photos": 2,
+      "sections": [
+        {
+          "title": "Drinks",
+          "items": [
+            {
+              "id": "7up",
+              "name": "7Up",
+              "sizes": [
+                [
+                  "Can",
+                  1.5
+                ],
+                [
+                  "1 L",
+                  3
+                ],
+                [
+                  "1.5 L",
+                  3.5
+                ]
+              ]
+            },
+            {
+              "id": "cola",
+              "name": "Cola",
+              "sizes": [
+                [
+                  "Can",
+                  1.5
+                ],
+                [
+                  "1 L",
+                  3
+                ],
+                [
+                  "1.5 L",
+                  3.5
+                ]
+              ]
+            },
+            {
+              "id": "fanta",
+              "name": "Fanta (Can)",
+              "price": 1.5,
+              "name_pt": "Fanta (Lata)"
+            },
+            {
+              "id": "red-bull",
+              "name": "Red Bull / Monster",
+              "price": 2.49
+            },
+            {
+              "id": "pedras-limao",
+              "name": "Pedras Limão",
+              "price": 1.5
+            },
+            {
+              "id": "pedras-natural",
+              "name": "Pedras Natural",
+              "price": 1.5
+            },
+            {
+              "id": "mango-lassi",
+              "name": "Mango Lassi",
+              "sizes": [
+                [
+                  "Glass",
+                  2.5
+                ],
+                [
+                  "Jug",
+                  7.49
+                ]
+              ],
+              "name_pt": "Lassi de Manga"
+            },
+            {
+              "id": "plain-lassi",
+              "name": "Plain Lassi",
+              "sizes": [
+                [
+                  "Glass",
+                  1.5
+                ],
+                [
+                  "Jug",
+                  4.5
+                ]
+              ],
+              "name_pt": "Lassi Natural"
+            },
+            {
+              "id": "water",
+              "name": "Water",
+              "sizes": [
+                [
+                  "500 ml",
+                  0.8
+                ],
+                [
+                  "1.5 L",
+                  1.8
+                ]
+              ],
+              "name_pt": "Água"
+            },
+            {
+              "id": "coffee",
+              "name": "Coffee",
+              "price": 1,
+              "name_pt": "Café"
+            },
+            {
+              "id": "cappuccino",
+              "name": "Cappuccino",
+              "price": 1.99
+            },
+            {
+              "id": "galao",
+              "name": "Galão",
+              "price": 1.49
+            }
+          ],
+          "title_pt": "Bebidas"
+        },
+        {
+          "title": "Dessert",
+          "items": [
+            {
+              "id": "salad-single",
+              "name": "Single Salad",
+              "price": 1,
+              "name_pt": "Salada Individual"
+            },
+            {
+              "id": "salad-full",
+              "name": "Full Salad",
+              "price": 2,
+              "name_pt": "Salada Grande"
+            },
+            {
+              "id": "raita",
+              "name": "Raita",
+              "price": 0.5
+            },
+            {
+              "id": "kheer",
+              "name": "Kheer",
+              "price": 2
+            },
+            {
+              "id": "ras-malai",
+              "name": "Ras Malai",
+              "price": 2.5
+            },
+            {
+              "id": "mix-sweet",
+              "name": "Mix Sweet",
+              "price": 12,
+              "name_pt": "Doces Sortidos"
+            }
+          ],
+          "title_pt": "Sobremesas"
+        }
+      ],
+      "order": 9,
+      "title_pt": "Bebidas e Sobremesas"
+    }
+  ]
+}
